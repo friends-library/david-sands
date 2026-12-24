@@ -2,14 +2,14 @@
 
 [.chapter-synopsis]
 * Visit to the Northern Counties
-* Letters from J. B. of Darington
+* Letters from J. B. of Darlington
 * G. Dillwyn
 * Attends the Northern Yearly Meeting at Carlisle
 * Yearly Meeting in London
 * Letter from a Friend of Philadelphia
 * Travels in England
 
-8th month 9th, 1795, accompanied by Isaac and Susannah Hadwin,
+9th month 9th, 1795, accompanied by Isaac and Susannah Hadwin,
 William Farrer also bearing us company,
 I set off to attend the quarterly meeting at Chester.
 I passed the first meeting in silence, but another being appointed,
@@ -98,7 +98,7 @@ and was laid close to the remains of John Woolman, at his own request.
 I now proceeded on my visit to a large seaport town on the northeast side of England,
 taking meetings in my way.
 On my journey I passed by the house near North Cave, where lived John Richardson,
-when with his father-in law, where also he served his apprenticeship.
+when with his father-in-law, where also he served his apprenticeship.
 The meeting is at present quite small,
 and few in it that appear as the offspring of that once great man, John Richardson.
 I had two meetings here, and many people came to them, I believe to profit.
@@ -299,7 +299,7 @@ He is a very tender young man,
 and I think will yet become very serviceable in the church, if spared.
 His sister was very kind, but seemed loath to give up to what was required of her.
 Here I again entered on a visit to the families of Friends.
-Margaret Bragg; continued with me, and appeared in the ministry, to the satisfaction,
+Margaret Bragg continued with me, and appeared in the ministry, to the satisfaction,
 I believe, of all.
 We had several public meetings, and visited all the families.
 We took leave of Friends and others here in much nearness of affection,
@@ -360,10 +360,10 @@ This shows the necessity of each one minding his own calling, and if he, dear ma
 had more strictly observed the Master`'s injunction "`to salute no man
 by the way,`" it is highly probable he would have escaped those
 perplexities which so much embittered the latter years of his life.^
-footnote:[John Pemberton was an emiment minister in the Society of Friends,
+footnote:[John Pemberton was an eminent minister in the Society of Friends,
 and also a man of a very tender mind,
 often fearful of omitting any duty.
-On a few occassions in the course of some of his religious services,
+On a few occasions in the course of some of his religious services,
 this caused him to yield to the counsel of others beyond what they were qualified to give.
 This was particularly the case in reference to his views of
 further service in Scotland and the Orkney Islands,
@@ -577,9 +577,9 @@ who are called forth to publish the glad tidings of peace and salvation,
 and who have known days of abounding, and their labors crowned with heavenly consolation,
 that a desire to live on the dainties of the Lord`'s table,
 may not excite to any movements or extension of service,
-which the great Master of the family has not clearly painted out.
+which the great Master of the family has not clearly pointed out.
 
-By this ship a valuable cargo goes from us to you: two dear women.
+By this ship a valuable cargo goes from us to you: two dear women,
 Friends from England, Deborah Darby and Rebecca Young, having,
 with singular diligence and very great acceptance, visited this continent,
 even in the remotest part, where Friends are settled,
