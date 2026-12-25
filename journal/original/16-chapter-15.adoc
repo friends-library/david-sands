@@ -96,7 +96,7 @@ is thought worthy of insertion; and may most properly be introduced here:
 [.salutation]
 Most Worthy and Honored Friend--
 
-Will you forgive the liberty I have taken in thus addressing you.
+Will you forgive the liberty I have taken in thus addressing you?
 Feelings of gratitude and love will not permit me to remain silent.
 I bless God, who has in mercy sent you, his faithful servant, amongst us,
 to administer to my necessity by pouring out, as it were,
@@ -400,7 +400,7 @@ but a surrender to those requisitions which, in the unfoldings of Divine wisdom,
 may be called for.
 
 I assure thee, my dear friend, I have often recurred to seasons of favor,
-when the light of truth-shined upon my understanding with, I apprehend,
+when the light of truth shined upon my understanding with, I apprehend,
 indubitable clearness; and as often have I had to regret the want of faith,
 and my aversion to become a fool: hence weakness and dimness of sight clothed my mind,
 and rendered me less susceptible of those impressions which were

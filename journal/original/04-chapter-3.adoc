@@ -93,13 +93,13 @@ so in true love and tender affection I bid thee farewell.
 [.signed-section-signature]
 David Sands.
 
-[.signed-section-context-close]
-Nantucket, 8th mo., 16, 1779.
-
 --
 
 [.embedded-content-document.letter]
 --
+
+[.signed-section-context-open]
+Nantucket, 8th mo., 16, 1779.
 
 [.salutation]
 My Dear and Beloved Wife--
